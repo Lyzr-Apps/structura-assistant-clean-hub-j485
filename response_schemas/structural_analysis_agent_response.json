@@ -1,0 +1,36 @@
+{
+  "agent_name": "Structural Analysis Agent",
+  "agent_id": "6999586adb37e68c87a52d2e",
+  "description": "Performs comparative analysis on gathered technical data - evaluates structural options side-by-side across criteria such as load capacity, cost, code compliance, durability, and suitability",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_summary": "string",
+    "options_compared": ["string"],
+    "comparison_criteria": [
+      {
+        "criterion": "string",
+        "evaluations": [
+          {
+            "option": "string",
+            "rating": "string",
+            "justification": "string"
+          }
+        ]
+      }
+    ],
+    "recommendation": {
+      "recommended_option": "string",
+      "rationale": "string",
+      "conditions": "string"
+    },
+    "risk_assessment": [
+      {
+        "option": "string",
+        "risks": "string",
+        "mitigations": "string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "69995898cfb4f05aa49ea8ba",
+  "description": "Orchestrates the research workflow \u2014 routes the user's query to sub-agents, coordinates data flow between research, analysis, and report generation, and aggregates the final comparative report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_title": "string",
+    "executive_summary": "string",
+    "data_sources": [
+      {
+        "category": "string",
+        "sources": [
+          "string"
+        ]
+      }
+    ],
+    "comparison_table": {
+      "options": [
+        "string"
+      ],
+      "criteria": [
+        {
+          "criterion_name": "string",
+          "values": [
+            {
+              "option": "string",
+              "value": "string",
+              "rating": "string"
+            }
+          ]
+        }
+      ]
+    },
+    "detailed_analysis": [
+      {
+        "section_title": "string",
+        "content": "string",
+        "key_data_points": [
+          "string"
+        ]
+      }
+    ],
+    "recommendations": {
+      "primary_recommendation": "string",
+      "rationale": "string",
+      "alternative_scenarios": [
+        {
+          "scenario": "string",
+          "recommended_option": "string"
+        }
+      ]
+    },
+    "references": [
+      {
+        "number": "number",
+        "citation": "string",
+        "url": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "report_title": "sample string",
+    "executive_summary": "sample string",
+    "data_sources": [
+      {
+        "category": "sample string",
+        "sources": [
+          "sample string"
+        ]
+      }
+    ],
+    "comparison_table": {
+      "options": [
+        "sample string"
+      ],
+      "criteria": [
+        {
+          "criterion_name": "sample string",
+          "values": [
+            {
+              "option": "sample string",
+              "value": "sample string",
+              "rating": "sample string"
+            }
+          ]
+        }
+      ]
+    },
+    "detailed_analysis": [
+      {
+        "section_title": "sample string",
+        "content": "sample string",
+        "key_data_points": [
+          "sample string"
+        ]
+      }
+    ],
+    "recommendations": {
+      "primary_recommendation": "sample string",
+      "rationale": "sample string",
+      "alternative_scenarios": [
+        {
+          "scenario": "sample string",
+          "recommended_option": "sample string"
+        }
+      ]
+    },
+    "references": [
+      {
+        "number": 0,
+        "citation": "sample string",
+        "url": "sample string"
+      }
+    ]
+  }
+}

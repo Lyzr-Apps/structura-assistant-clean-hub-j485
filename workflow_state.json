@@ -1,0 +1,55 @@
+{
+  "app_name": "StructAssist Research Assistant",
+  "agents": {
+    "manager": {
+      "agent_id": "69995898cfb4f05aa49ea8ba",
+      "name": "Research Coordinator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": ["managed_agents"],
+      "managed_agents": [
+        "6999586afc4ac560ff186445",
+        "6999586adb37e68c87a52d2e",
+        "69995881711ecaca449d0624"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6999586afc4ac560ff186445",
+        "name": "Technical Research Agent",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "top_p": 1,
+        "capabilities": ["web_search_builtin"]
+      },
+      {
+        "agent_id": "6999586adb37e68c87a52d2e",
+        "name": "Structural Analysis Agent",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.3,
+        "top_p": 1,
+        "capabilities": []
+      },
+      {
+        "agent_id": "69995881711ecaca449d0624",
+        "name": "Report Generation Agent",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.4,
+        "top_p": 0.95,
+        "capabilities": ["file_output"]
+      }
+    ]
+  },
+  "primary_agent_id": "69995898cfb4f05aa49ea8ba",
+  "all_agent_ids": [
+    "6999586afc4ac560ff186445",
+    "6999586adb37e68c87a52d2e",
+    "69995881711ecaca449d0624",
+    "69995898cfb4f05aa49ea8ba"
+  ]
+}

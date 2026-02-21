@@ -1,0 +1,50 @@
+{
+  "agent_name": "Technical Research Agent",
+  "agent_id": "6999586afc4ac560ff186445",
+  "description": "Searches the web for building codes, material specifications, load calculation references, academic papers, case studies, and manufacturer data relevant to structural engineering queries",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "research_summary": "string",
+    "building_codes": [
+      {
+        "code_name": "string",
+        "relevant_sections": "string",
+        "key_requirements": "string",
+        "source_url": "string"
+      }
+    ],
+    "material_specs": [
+      {
+        "material_name": "string",
+        "properties_data": "string",
+        "cost_range": "string",
+        "source": "string"
+      }
+    ],
+    "case_studies": [
+      {
+        "project_name": "string",
+        "description": "string",
+        "key_findings": "string",
+        "source_url": "string"
+      }
+    ],
+    "academic_research": [
+      {
+        "paper_title": "string",
+        "authors": "string",
+        "key_findings": "string",
+        "source_url": "string"
+      }
+    ],
+    "references": [
+      {
+        "title": "string",
+        "url": "string",
+        "type": "string"
+      }
+    ]
+  }
+}

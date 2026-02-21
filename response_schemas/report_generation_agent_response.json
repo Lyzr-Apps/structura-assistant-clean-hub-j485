@@ -1,0 +1,65 @@
+{
+  "agent_name": "Report Generation Agent",
+  "agent_id": "69995881711ecaca449d0624",
+  "description": "Compiles research findings and analysis into a professional comparative report with executive summary, side-by-side evaluation tables, recommendations, and source citations. Generates downloadable PDF reports.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  },
+  "response_schema": {
+    "report_title": "string",
+    "executive_summary": "string",
+    "data_sources": [
+      {
+        "category": "string",
+        "sources": ["string"]
+      }
+    ],
+    "comparison_table": {
+      "options": ["string"],
+      "criteria": [
+        {
+          "criterion_name": "string",
+          "values": [
+            {
+              "option": "string",
+              "value": "string",
+              "rating": "string"
+            }
+          ]
+        }
+      ]
+    },
+    "detailed_analysis": [
+      {
+        "section_title": "string",
+        "content": "string",
+        "key_data_points": ["string"]
+      }
+    ],
+    "recommendations": {
+      "primary_recommendation": "string",
+      "rationale": "string",
+      "alternative_scenarios": [
+        {
+          "scenario": "string",
+          "recommended_option": "string"
+        }
+      ]
+    },
+    "references": [
+      {
+        "number": "number",
+        "citation": "string",
+        "url": "string"
+      }
+    ]
+  }
+}

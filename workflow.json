@@ -1,0 +1,53 @@
+{
+  "name": "StructAssist Research Assistant",
+  "description": "A structural engineering research assistant that coordinates technical research, comparative analysis, and professional report generation through a manager-subagent workflow.",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Research Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Research Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "69995898cfb4f05aa49ea8ba"
+    },
+    {
+      "id": "research_agent",
+      "type": "Agent",
+      "label": "Technical Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999586afc4ac560ff186445"
+    },
+    {
+      "id": "analysis_agent",
+      "type": "Agent",
+      "label": "Structural Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6999586adb37e68c87a52d2e"
+    },
+    {
+      "id": "report_agent",
+      "type": "Agent",
+      "label": "Report Generation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995881711ecaca449d0624"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Comparative Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "research_agent" },
+    { "source": "manager_agent", "target": "analysis_agent" },
+    { "source": "manager_agent", "target": "report_agent" },
+    { "source": "manager_agent", "target": "output_node" }
+  ]
+}
